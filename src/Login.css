@@ -1,0 +1,262 @@
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(25, 20, 65, 0.92), rgba(47, 64, 145, 0.85)),
+    url("./assets/dashboard-bg.jpg") center/cover no-repeat;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 2;
+  animation: loginAppear 0.8s ease;
+}
+
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-brand {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.brand-icon {
+  font-size: 42px;
+  margin-bottom: 5px;
+}
+
+.login-brand h2 {
+  color: #30256c;
+  font-size: 27px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.login-brand p {
+  color: #77718f;
+  margin-top: 6px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.login-heading {
+  margin-bottom: 25px;
+}
+
+.login-heading h1 {
+  color: #252047;
+  font-size: 29px;
+  margin-bottom: 8px;
+}
+
+.login-heading p {
+  color: #77748b;
+  font-size: 14px;
+}
+
+.login-field {
+  margin-bottom: 19px;
+}
+
+.login-field label {
+  display: block;
+  color: #302b50;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.login-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #dedced;
+  border-radius: 11px;
+  outline: none;
+  font-size: 14px;
+  background: #fafaff;
+  transition: 0.3s;
+}
+
+.login-field input:focus {
+  border-color: #6655d9;
+  box-shadow: 0 0 0 4px rgba(102, 85, 217, 0.12);
+  background: white;
+}
+
+.forgot-password {
+  text-align: right;
+  margin: 0 0 22px;
+}
+
+.forgot-password button,
+.login-switch button {
+  border: none;
+  background: none;
+  color: #6655d9;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #6655d9, #3478dc);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(83, 91, 205, 0.25);
+}
+
+.login-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(83, 91, 205, 0.35);
+}
+
+.login-message {
+  text-align: center;
+  color: #5545bd;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.login-switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #77748b;
+  font-size: 14px;
+}
+
+.login-footer {
+  text-align: center;
+  color: #9995a9;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+.login-decoration {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  animation: floatLogin 6s ease-in-out infinite;
+}
+
+.decoration-one {
+  width: 220px;
+  height: 220px;
+  background: rgba(138, 112, 255, 0.3);
+  top: 5%;
+  left: 8%;
+}
+
+.decoration-two {
+  width: 180px;
+  height: 180px;
+  background: rgba(49, 169, 255, 0.3);
+  bottom: 5%;
+  right: 8%;
+  animation-delay: 2s;
+}
+
+.decoration-three {
+  width: 90px;
+  height: 90px;
+  background: rgba(255, 255, 255, 0.15);
+  top: 15%;
+  right: 20%;
+  animation-delay: 1s;
+}
+
+@keyframes floatLogin {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+
+  .login-heading h1 {
+    font-size: 25px;
+  }
+}
+.student-illustration {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.student-illustration img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  animation: studentFloat 3s ease-in-out infinite;
+}
+
+@keyframes studentFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Premium glass login card */
+.login-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 25px 70px rgba(12, 10, 50, 0.35);
+}
+
+/* Smooth input animation */
+.login-field input {
+  transition: all 0.3s ease;
+}
+
+.login-field input:focus {
+  transform: translateY(-2px);
+}
+
+/* Button animation */
+.login-button {
+  background-size: 200% auto;
+  transition: all 0.4s ease;
+}
+
+.login-button:hover {
+  background-position: right center;
+  transform: translateY(-3px);
+}
